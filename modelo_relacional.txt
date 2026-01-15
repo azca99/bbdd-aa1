@@ -1,0 +1,8 @@
+libros [#id, titulo, sinopsis, fecha_publicacion, idioma, numero_paginas, isbn, disponible, -id_editorial, -id_categoria]
+socios [#id, nombre, apellidos, email, dni, activo, telefono, fecha_alta]
+autores [#id, nombre, apellidos, seudonimo, nacionalidad, fecha_nacimiento, activo, biografia]
+prestamos [#id, estado, fecha_prestamo, fecha_prevista_devolucion, fecha_devolucion, penalizacion_euros, observaciones, origen, -id_socio]
+editoriales [#id, nombre, activa, ciudad, pais, web, email_contacto, fecha_fundacion]
+categorias [#id, nombre, descripcion, activa, prioridad, fecha_creacion, color, codigo, -id_categoria_padre]
+libro_autor [#(-id_libro, -id_autor)]
+prestamo_libro [#(-id_prestamo, -id_libro)]
